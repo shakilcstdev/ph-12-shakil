@@ -1,0 +1,16 @@
+{
+  "users": [
+    { "id": 1, "name": "Admin", "email": "admin@test.com", "isAdmin": true, "subscription": true },
+    { "id": 2, "name": "User1", "email": "user1@test.com", "isAdmin": false, "subscription": false }
+  ],
+  "posts": [
+    { "id": 1, "title": "First Post", "description": "This is first post", "author": "User1", "tags": ["react"], "upVote": 5, "downVote": 2 },
+    { "id": 2, "title": "Second Post", "description": "Second post here", "author": "Admin", "tags": ["mern"], "upVote": 10, "downVote": 1 }
+  ],
+  "comments": [
+    { "id": 1, "postId": 1, "comment": "Nice post", "email": "user2@test.com" }
+  ],
+  "announcements": [
+    { "id": 1, "title": "Site Update", "description": "New features added!" }
+  ]
+}
